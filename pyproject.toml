@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filesplit"
+version = "1.0.0"
+description = "Split large files into parts and merge them back with hash verification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hassan Elsayed", email = "acc.hassan.2012@gmail.com" }]
+keywords = ["windows", "split", "merge", "large-files", "sha256", "cli", "tkinter"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Win32 (MS Windows)",
+  "Environment :: X11 Applications",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hassanelsayed91/filesplit"
+Issues = "https://github.com/hassanelsayed91/filesplit/issues"
+Changelog = "https://github.com/hassanelsayed91/filesplit/blob/main/CHANGELOG.md"
+
+[project.scripts]
+filesplit = "filesplit.cli:main"
+
+[tool.setuptools]
+packages = ["filesplit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
